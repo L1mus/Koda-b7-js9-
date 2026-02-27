@@ -11,7 +11,7 @@ const data = "Hello Dunia !";
 const data2 = 2000;
 
 
-const editArrWithFnCallBack= (dataArr,callback) => {
+const prosesArray= (arr,processor) => {
   if(!Array.isArray(dataArr)){
     console.log("input invalid, data must be of array type")
   }
